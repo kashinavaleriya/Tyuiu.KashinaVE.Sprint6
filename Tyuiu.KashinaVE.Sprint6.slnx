@@ -4,4 +4,9 @@
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task0.V27.Test/Tyuiu.KashinaVE.Sprint6.Task0.V27.Test.csproj" Id="eafdb18b-d3f1-4981-a01c-7c6043351813" />
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task0.V27/Tyuiu.KashinaVE.Sprint6.Task0.V27.csproj" Id="f18951f4-be29-476d-a275-a02882d3cad8" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task1.V28.Lib/Tyuiu.KashinaVE.Sprint6.Task1.V28.Lib.csproj" Id="fb0f8947-dff9-44cf-9e3a-5375dc46723f" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task1.V28.Test/Tyuiu.KashinaVE.Sprint6.Task1.V28.Test.csproj" Id="0dbc5f29-7cf4-459c-bca0-ab7b92cc29d4" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task1.V28/Tyuiu.KashinaVE.Sprint6.Task1.V28.csproj" Id="e33b0799-576a-4168-a83e-82a169efddba" />
+  </Folder>
 </Solution>
