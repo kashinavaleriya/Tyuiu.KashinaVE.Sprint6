@@ -1,8 +1,6 @@
+using Tyuiu.KashinaVE.Sprint6.Task0.V27.Lib;
 
-
-using Tyuiu.KashinaVE.Sprint6.Task0.V26.Lib;
-
-namespace Tyuiu.KashinaVE.Sprint6.Task0.V26
+namespace Tyuiu.KashinaVE.Sprint6.Task0.V27
 {
     public partial class FormMain : Form
     {
@@ -48,7 +46,9 @@ namespace Tyuiu.KashinaVE.Sprint6.Task0.V26
 
         private void label1_Click(object sender, EventArgs e)
         {
-            
+
         }
     }
 }
+
+

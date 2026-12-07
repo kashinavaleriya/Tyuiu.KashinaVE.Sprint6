@@ -1,4 +1,4 @@
-namespace Tyuiu.KashinaVE.Sprint6.Task0.V26
+namespace Tyuiu.KashinaVE.Sprint6.Task0.V27
 {
     internal static class Program
     {

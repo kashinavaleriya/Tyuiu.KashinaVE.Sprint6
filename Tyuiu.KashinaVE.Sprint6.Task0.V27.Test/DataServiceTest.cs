@@ -1,5 +1,5 @@
-﻿using Tyuiu.KashinaVE.Sprint6.Task0.V26.Lib;
-namespace Tyuiu.KashinaVE.Sprint6.Task0.V26.Test
+﻿using Tyuiu.KashinaVE.Sprint6.Task0.V27.Lib;
+namespace Tyuiu.KashinaVE.Sprint6.Task0.V27.Test
 {
     [TestClass]
     public sealed class DataServiceTest
@@ -11,15 +11,16 @@ namespace Tyuiu.KashinaVE.Sprint6.Task0.V26.Test
 
             int x = 4;
 
-            
 
-            double expected = -6.0; 
 
-            
+            double expected = -6.0;
+
+
             double actual = ds.Calculate(x);
 
-            
+
             Assert.AreEqual(expected, actual);
         }
     }
 }
+

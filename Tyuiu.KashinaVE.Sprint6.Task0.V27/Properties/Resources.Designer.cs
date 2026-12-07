@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Tyuiu.KashinaVE.Sprint6.Task0.V26.Properties {
+namespace Tyuiu.KashinaVE.Sprint6.Task0.V27.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace Tyuiu.KashinaVE.Sprint6.Task0.V26.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Tyuiu.KashinaVE.Sprint6.Task0.V26.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Tyuiu.KashinaVE.Sprint6.Task0.V27.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -57,6 +57,16 @@ namespace Tyuiu.KashinaVE.Sprint6.Task0.V26.Properties {
             }
             set {
                 resourceCulture = value;
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2026_12_07_183609 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2026-12-07 183609", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
             }
         }
     }
