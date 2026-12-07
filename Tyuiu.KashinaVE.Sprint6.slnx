@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task0.V26.Lib/Tyuiu.KashinaVE.Sprint6.Task0.V26.Lib.csproj" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task0.V26.Test/Tyuiu.KashinaVE.Sprint6.Task0.V26.Test.csproj" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task0.V26/Tyuiu.KashinaVE.Sprint6.Task0.V26.csproj" Id="fa491835-830f-41fa-ba16-ddca4e2472c4" />
+  </Folder>
+</Solution>
