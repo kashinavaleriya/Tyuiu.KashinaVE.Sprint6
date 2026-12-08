@@ -19,4 +19,24 @@
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task3.V14.Test/Tyuiu.KashinaVE.Sprint6.Task3.V14.Test.csproj" Id="c71fef0c-9aa2-4165-94c6-86df65bccca9" />
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task3.V14/Tyuiu.KashinaVE.Sprint6.Task3.V14.csproj" Id="5a1412b0-df0e-422c-9104-5caa79f41c1b" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task4.V29.Lib/Tyuiu.KashinaVE.Sprint6.Task4.V29.Lib.csproj" Id="281053cd-6789-413c-a126-dd9f661e667d" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task4.V29.Test/Tyuiu.KashinaVE.Sprint6.Task4.V29.Test.csproj" Id="7b11f72e-5f52-4f2c-963e-cf58fe320b14" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task4.V29/Tyuiu.KashinaVE.Sprint6.Task4.V29.csproj" Id="4dd0365c-46b3-4bc4-a319-de01ecfe8ac0" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task5.V1.Lib/Tyuiu.KashinaVE.Sprint6.Task5.V1.Lib.csproj" Id="9996e2d3-fa3b-46d7-90c2-c8ae9a1250b9" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task5.V1.Test/Tyuiu.KashinaVE.Sprint6.Task5.V1.Test.csproj" Id="df5d918f-2ec5-475b-b4ba-bcc757992061" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task5.V1/Tyuiu.KashinaVE.Sprint6.Task5.V1.csproj" Id="22ed8f91-98e7-482e-b411-aeb5084fbed0" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task6.V30.Lib/Tyuiu.KashinaVE.Sprint6.Task6.V30.Lib.csproj" Id="22e9b154-bd22-472f-a03d-1e67a4f85662" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task6.V30.Test/Tyuiu.KashinaVE.Sprint6.Task6.V30.Test.csproj" Id="0777c366-99b6-4adb-920f-a4e9b9dfcea6" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task6.V30/Tyuiu.KashinaVE.Sprint6.Task6.V30.csproj" Id="416e2698-8197-4808-9ba4-9e0c33295745" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task7.V4.Lib/Tyuiu.KashinaVE.Sprint6.Task7.V4.Lib.csproj" Id="13459ddb-7b4e-4ddd-aa0f-761957752601" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task7.V4.Test/Tyuiu.KashinaVE.Sprint6.Task7.V4.Test.csproj" Id="61bc3760-8d69-4f2a-a607-f5763ee80a88" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task7.V4/Tyuiu.KashinaVE.Sprint6.Task7.V4.csproj" Id="45468721-4df7-4887-921f-dd9d28fd186f" />
+  </Folder>
 </Solution>
