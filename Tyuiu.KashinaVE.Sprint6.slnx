@@ -9,4 +9,14 @@
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task1.V28.Test/Tyuiu.KashinaVE.Sprint6.Task1.V28.Test.csproj" Id="0dbc5f29-7cf4-459c-bca0-ab7b92cc29d4" />
     <Project Path="Tyuiu.KashinaVE.Sprint6.Task1.V28/Tyuiu.KashinaVE.Sprint6.Task1.V28.csproj" Id="e33b0799-576a-4168-a83e-82a169efddba" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task2.V12.Lib/Tyuiu.KashinaVE.Sprint6.Task2.V12.Lib.csproj" Id="1e1057f8-bd35-4bcf-9037-f2dd30128f94" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task2.V12.Test/Tyuiu.KashinaVE.Sprint6.Task2.V12.Test.csproj" Id="d1dd2c8d-1ca6-447f-a482-b7caf02443f8" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task2.V12/Tyuiu.KashinaVE.Sprint6.Task2.V12.csproj" Id="7f1285b4-1ff7-4a66-9bb2-3097083e690c" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task3.V14.Lib/Tyuiu.KashinaVE.Sprint6.Task3.V14.Lib.csproj" Id="539cd49e-9d9c-42e1-9304-3c8b901c330b" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task3.V14.Test/Tyuiu.KashinaVE.Sprint6.Task3.V14.Test.csproj" Id="c71fef0c-9aa2-4165-94c6-86df65bccca9" />
+    <Project Path="Tyuiu.KashinaVE.Sprint6.Task3.V14/Tyuiu.KashinaVE.Sprint6.Task3.V14.csproj" Id="5a1412b0-df0e-422c-9104-5caa79f41c1b" />
+  </Folder>
 </Solution>
